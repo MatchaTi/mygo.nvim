@@ -1,0 +1,28 @@
+{
+  "name": "MyGo",
+  "version": 1,
+  "shared": {
+    "backgroundColor": "#0d1117",
+    "colorPaletteOverrides": [
+      "#0d1117",
+      "#f0abfc",
+      "#93c5fd",
+      "#d19a66",
+      "#7aa2f7",
+      "#bb9af7",
+      "#60a5fa",
+      "#c9d7e8",
+      "#6b7f99",
+      "#f5d0fe",
+      "#93c5fd",
+      "#fff1c6",
+      "#9cc9ff",
+      "#f0abfc",
+      "#7dd3fc",
+      "#e6f0ff",
+    ],
+    "cursorColor": "#c9d7e8",
+    "foregroundColor": "#c9d7e8"
+  }
+}
+

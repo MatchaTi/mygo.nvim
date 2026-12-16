@@ -1,0 +1,73 @@
+# Theme: mygo
+# By: MatchaTi
+
+theme[main_bg]="#0d1117"
+theme[main_fg]="#c9d7e8"
+
+# Title color for boxes
+theme[title]="#c9d7e8"
+
+# Highlight color for keyboard shortcuts
+theme[hi_fg]="#d19a66"
+
+# Selected item in processes box
+theme[selected_bg]="#1a1f2e"
+theme[selected_fg]="#bb9af7"
+
+# Misc colors for processes box including mini cpu graphs, details memory graph and details status text
+theme[proc_misc]="#bb9af7"
+
+# Cpu box outline color
+theme[cpu_box]="#78a1cf"
+
+# Memory/disks box outline color
+theme[mem_box]="#78a1cf"
+
+# Net up/down box outline color
+theme[net_box]="#78a1cf"
+
+# Processes box outline color
+theme[proc_box]="#78a1cf"
+
+# Box divider line and small boxes line color
+theme[div_line]="#78a1cf"
+
+# Temperature graph colors
+theme[temp_start]="#d19a66"
+theme[temp_mid]="#fff1c6"
+theme[temp_end]="#f5d0fe"
+
+# CPU graph colors
+theme[cpu_start]="#d19a66"
+theme[cpu_mid]="#fff1c6"
+theme[cpu_end]="#f5d0fe"
+
+# Mem/Disk free meter
+theme[free_start]="#d19a66"
+theme[free_mid]="#fff1c6"
+theme[free_end]="#f5d0fe"
+
+# Mem/Disk cached meter
+theme[cached_start]="#d19a66"
+theme[cached_mid]="#fff1c6"
+theme[cached_end]="#f5d0fe"
+
+# Mem/Disk available meter
+theme[available_start]="#d19a66"
+theme[available_mid]="#fff1c6"
+theme[available_end]="#f5d0fe"
+
+# Mem/Disk used meter
+theme[used_start]="#d19a66"
+theme[used_mid]="#fff1c6"
+theme[used_end]="#f5d0fe"
+
+# Download graph colors
+theme[download_start]="#d19a66"
+theme[download_mid]="#fff1c6"
+theme[download_end]="#f5d0fe"
+
+# Upload graph colors
+theme[upload_start]="#d19a66"
+theme[upload_mid]="#fff1c6"
+theme[upload_end]="#f5d0fe"

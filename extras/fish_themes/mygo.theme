@@ -1,0 +1,25 @@
+# MyGo
+
+# Syntax Highlighting Colors
+fish_color_normal c9d7e8
+fish_color_command bb9af7
+fish_color_keyword f0abfc
+fish_color_quote fff1c6
+fish_color_redirection c9d7e8
+fish_color_end d19a66
+fish_color_option f0abfc
+fish_color_error f5d0fe
+fish_color_param bb9af7
+fish_color_comment 6b7f99
+fish_color_selection --background=333d4b
+fish_color_search_match --background=333d4b
+fish_color_operator d19a66
+fish_color_escape f0abfc
+fish_color_autosuggestion 6b7f99
+
+# Completion Pager Colors
+fish_pager_color_progress 6b7f99
+fish_pager_color_prefix bb9af7
+fish_pager_color_completion c9d7e8
+fish_pager_color_description 6b7f99
+fish_pager_color_selected_background --background=333d4b

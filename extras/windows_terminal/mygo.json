@@ -1,0 +1,25 @@
+# Add the following object to your Windows Terminal configuration
+# https://learn.microsoft.com/en-us/windows/terminal/customize-settings/color-schemes#creating-your-own-color-scheme
+{
+    "background": "#0d1117",
+    "black": "#0a0e12",
+    "blue": "#7aa2f7",
+    "brightBlack": "#6b7f99",
+    "brightBlue": "#7aa2f7",
+    "brightCyan": "#bb9af7",
+    "brightGreen": "#d19a66",
+    "brightPurple": "#bb9af7",
+    "brightRed": "#f5d0fe",
+    "brightWhite": "#c9d7e8",
+    "brightYellow": "#fff1c6",
+    "cursorColor": "#c9d7e8",
+    "cyan": "#bb9af7",
+    "foreground": "#c9d7e8",
+    "green": "#d19a66",
+    "name": "MyGo",
+    "purple": "#f0abfc",
+    "red": "#f5d0fe",
+    "selectionBackground": "#333d4b",
+    "white": "#9cc9ff",
+    "yellow": "#fff1c6"
+}

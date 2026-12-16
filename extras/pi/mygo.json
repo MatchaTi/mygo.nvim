@@ -1,0 +1,63 @@
+{
+  "$schema": "https://raw.githubusercontent.com/badlogic/pi-mono/main/packages/coding-agent/src/modes/interactive/theme/theme-schema.json",
+  "name": "MyGo",
+  "colors": {
+    "accent": "#7aa2f7",
+    "border": "#78a1cf",
+    "borderAccent": "#bb9af7",
+    "borderMuted": "#0a0e12",
+    "success": "#f0abfc",
+    "error": "#f0abfc",
+    "warning": "#fff1c6",
+    "muted": "#9cc9ff",
+    "dim": "#9cc9ff",
+    "text": "",
+    "thinkingText": "#6b7f99",
+
+    "selectedBg": "#333d4b",
+    "userMessageBg": "#0d1117",
+    "userMessageText": "",
+    "customMessageBg": "#0d1117",
+    "customMessageText": "",
+    "customMessageLabel": "#bb9af7",
+    "toolPendingBg": "#1a1f2e",
+    "toolSuccessBg": "#1a1f2e",
+    "toolErrorBg": "#181922",
+    "toolTitle": "",
+    "toolOutput": "#9cc9ff",
+
+    "mdHeading": "#7aa2f7",
+    "mdLink": "#7dd3fc",
+    "mdLinkUrl": "#6b7f99",
+    "mdCode": "#7aa2f7",
+    "mdCodeBlock": "#0d1117",
+    "mdCodeBlockBorder": "#6b7f99",
+    "mdQuote": "#6b7f99",
+    "mdQuoteBorder": "#6b7f99",
+    "mdHr": "#d19a66",
+    "mdListBullet": "#d19a66",
+
+    "toolDiffAdded": "#294250",
+    "toolDiffRemoved": "#463850",
+    "toolDiffContext": "#6b7f99",
+
+    "syntaxComment": "#6b7f99",
+    "syntaxKeyword": "#bb9af7",
+    "syntaxFunction": "#7aa2f7",
+    "syntaxVariable": "#c9d7e8",
+    "syntaxString": "#d19a66",
+    "syntaxNumber": "#d19a66",
+    "syntaxType": "#93c5fd",
+    "syntaxOperator": "#7dd3fc",
+    "syntaxPunctuation": "#7dd3fc",
+
+    "thinkingOff": "#6b7f99",
+    "thinkingMinimal": "#9cc9ff",
+    "thinkingLow": "#6b7f99",
+    "thinkingMedium": "#7aa2f7",
+    "thinkingHigh": "#f0abfc",
+    "thinkingXhigh": "#bb9af7",
+
+    "bashMode": "#d19a66"
+  }
+}

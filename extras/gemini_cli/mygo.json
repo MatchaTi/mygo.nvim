@@ -1,0 +1,40 @@
+{
+  "name": "MyGo",
+  "type": "custom",
+  "text": {
+    "primary": "#c9d7e8",
+    "secondary": "#9cc9ff",
+    "response": "#c9d7e8"
+  },
+  "background": {
+    "primary": "#0d1117",
+    "diff": {
+      "added": "#294250",
+      "removed": "#463850"
+    }
+  },
+  "border": {
+    "default": "#1a1f2e",
+    "focused": "#7aa2f7"
+  },
+  "ui": {
+    "comment": "#6b7f99",
+    "symbol": "#9cc9ff",
+    "gradient": ["#7aa2f7", "#f0abfc", "#bb9af7"]
+  },
+  "Background": "#0d1117",
+  "Foreground": "#c9d7e8",
+  "LightBlue": "#93c5fd",
+  "AccentBlue": "#f0abfc",
+  "AccentPurple": "#bb9af7",
+  "AccentCyan": "#bb9af7",
+  "AccentGreen": "#d19a66",
+  "AccentYellow": "#d19a66",
+  "AccentRed": "#f5d0fe",
+  "DiffAdded": "#294250",
+  "DiffRemoved": "#463850",
+  "Comment": "#6b7f99",
+  "Gray": "#9cc9ff",
+  "DarkGray": "#0d1117",
+  "GradientColors": ["#7aa2f7", "#f0abfc", "#bb9af7"]
+}

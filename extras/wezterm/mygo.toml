@@ -1,0 +1,45 @@
+[colors]
+foreground = "#c9d7e8"
+background = "#0d1117"
+cursor_bg = "#c9d7e8"
+cursor_border = "#c9d7e8"
+cursor_fg = "#0d1117"
+selection_bg = "#333d4b"
+selection_fg = "#c9d7e8"
+split = "#7aa2f7"
+compose_cursor = "#d19a66"
+scrollbar_thumb = "#1a1f2e"
+
+ansi = ["#0d1117", "#f0abfc", "#93c5fd", "#d19a66", "#7aa2f7", "#bb9af7", "#60a5fa", "#c9d7e8"]
+brights = ["#6b7f99", "#f5d0fe", "#93c5fd", "#fff1c6", "#9cc9ff", "#f0abfc", "#7dd3fc", "#e6f0ff"]
+
+[colors.tab_bar]
+inactive_tab_edge = "#0d1117"
+background = "#0d1117"
+
+[colors.tab_bar.active_tab]
+fg_color = "#0d1117"
+bg_color = "#7aa2f7"
+
+[colors.tab_bar.inactive_tab]
+fg_color = "#6b7f99"
+bg_color = "#1a1f2e"
+
+[colors.tab_bar.inactive_tab_hover]
+fg_color = "#7aa2f7"
+bg_color = "#1a1f2e"
+# intensity = "Bold"
+
+[colors.tab_bar.new_tab_hover]
+fg_color = "#7aa2f7"
+bg_color = "#0d1117"
+intensity = "Bold"
+
+[colors.tab_bar.new_tab]
+fg_color = "#7aa2f7"
+bg_color = "#0d1117"
+
+[metadata]
+aliases = []
+author = "MatchaTi"
+name = "mygo"

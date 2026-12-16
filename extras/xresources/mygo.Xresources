@@ -1,0 +1,23 @@
+! MyGo colors for Xresources
+
+*background: #0d1117
+*foreground: #c9d7e8
+
+*color0: #0a0e12
+*color1: #f5d0fe
+*color2: #d19a66
+*color3: #fff1c6
+*color4: #7aa2f7
+*color5: #f0abfc
+*color6: #bb9af7
+*color7: #9cc9ff
+
+*color8: #6b7f99
+*color9: #f5d0fe
+*color10: #d19a66
+*color11: #fff1c6
+*color12: #7aa2f7
+*color13: #f0abfc
+*color14: #bb9af7
+*color15: #c9d7e8
+ 

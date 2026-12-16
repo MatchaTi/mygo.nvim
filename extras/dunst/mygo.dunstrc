@@ -1,0 +1,17 @@
+# MyGo colors for dunst
+# For more configuration options see https://github.com/dunst-project/dunst/blob/master/dunstrc
+
+[urgency_low]
+    background = "#0d1117"
+    foreground = "#c9d7e8"
+    frame_color = "#c9d7e8"
+
+[urgency_normal]
+    background = "#0d1117"
+    foreground = "#c9d7e8"
+    frame_color = "#c9d7e8"
+
+[urgency_critical]
+    background = "#1a1f2e"
+    foreground = "#f0abfc"
+    frame_color = "#f0abfc"

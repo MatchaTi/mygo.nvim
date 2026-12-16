@@ -1,0 +1,27 @@
+gui:
+  nerdFontsVersion: "3"
+  theme:
+    activeBorderColor:
+      - "#d19a66"
+      - "bold"
+    inactiveBorderColor:
+      - "#78a1cf"
+    searchingActiveBorderColor:
+      - "#d19a66"
+      - "bold"
+    optionsTextColor:
+      - "#7aa2f7"
+    selectedLineBgColor:
+      - "#333d4b"
+    cherryPickedCommitFgColor:
+      - "#7aa2f7"
+    cherryPickedCommitBgColor:
+      - "#f0abfc"
+    markedBaseCommitFgColor:
+      - "#7aa2f7"
+    markedBaseCommitBgColor:
+      - "#fff1c6"
+    unstagedChangesColor:
+      - "#f0abfc"
+    defaultFgColor:
+      - "#c9d7e8"

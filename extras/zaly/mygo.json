@@ -1,0 +1,162 @@
+{
+  "$schema": "https://zaly.dev/schemas/theme.schema.json",
+  "accent": "#d19a66",
+  "bg": "#0d1117",
+  "border": "#78a1cf",
+  "borderTitle": {
+    "bold": true,
+    "fg": "#78a1cf"
+  },
+  "code": {
+    "bg": "#0d1117-1"
+  },
+  "comment": {
+    "fg": "#6b7f99",
+    "italic": true
+  },
+  "delim": {
+    "fg": "#7dd3fc"
+  },
+  "diffAdd": {
+    "bg": "#294250"
+  },
+  "diffContext": {
+    "bg": "#1b222b"
+  },
+  "diffDel": {
+    "bg": "#463850"
+  },
+  "divider": "#78a1cf",
+  "error": "#f0abfc",
+  "fg": "#c9d7e8",
+  "gutter": "#6b7f99",
+  "highlight": {
+    "bg": "#1a1f2e",
+    "fg": "#c9d7e8"
+  },
+  "id": "mygo",
+  "info": "#60a5fa",
+  "mdCode": {
+    "bg": "#6b7f99",
+    "fg": "#7aa2f7"
+  },
+  "mdCodeBlock": {
+    "bg": "#0d1117-1",
+    "fg": "#c9d7e8"
+  },
+  "mdHeading": {
+    "bg": "#18202d",
+    "bold": true,
+    "fg": "#7aa2f7"
+  },
+  "mdHeading1": {
+    "bg": "#18202d",
+    "bold": true,
+    "fg": "#7aa2f7"
+  },
+  "mdHeading2": {
+    "bg": "#252729",
+    "bold": true,
+    "fg": "#fff1c6"
+  },
+  "mdHeading3": {
+    "bg": "#211f1f",
+    "bold": true,
+    "fg": "#d19a66"
+  },
+  "mdHeading4": {
+    "bg": "#18242e",
+    "bold": true,
+    "fg": "#7dd3fc"
+  },
+  "mdHeading5": {
+    "bg": "#24202e",
+    "bold": true,
+    "fg": "#f0abfc"
+  },
+  "mdHeading6": {
+    "bg": "#1e1f2d",
+    "bold": true,
+    "fg": "#bb9af7"
+  },
+  "mdHr": {
+    "bold": true,
+    "fg": "#d19a66"
+  },
+  "mdLink": {
+    "fg": "#7dd3fc",
+    "underline": true
+  },
+  "mdListBullet": {
+    "fg": "#d19a66"
+  },
+  "mdListChecked": {
+    "fg": "#f0abfc"
+  },
+  "mdListUnchecked": {
+    "fg": "#7aa2f7"
+  },
+  "mdQuote": {
+    "fg": "#6b7f99",
+    "italic": false
+  },
+  "mdTable": "#d19a66",
+  "mdTag": {
+    "fg": "#f5d0fe"
+  },
+  "mdTagDelimiter": {
+    "fg": "#93c5fd"
+  },
+  "muted": "#6b7f99",
+  "name": "MyGo",
+  "overlay": {
+    "bg": "#0d1117",
+    "fg": "#c9d7e8"
+  },
+  "primary": "#7aa2f7",
+  "quiet": {
+    "dim": true,
+    "fg": "#6b7f99",
+    "italic": true
+  },
+  "selection": {
+    "bg": "#333d4b"
+  },
+  "success": "#7dd3fc",
+  "syntaxBoolean": {
+    "fg": "#93c5fd"
+  },
+  "syntaxBracket": {
+    "fg": "#9cc9ff"
+  },
+  "syntaxConstant": {
+    "fg": "#bb9af7"
+  },
+  "syntaxDelimiter": {
+    "fg": "#7dd3fc"
+  },
+  "syntaxField": {
+    "fg": "inherit"
+  },
+  "syntaxFunction": {
+    "fg": "#7aa2f7"
+  },
+  "syntaxNumber": {
+    "fg": "#d19a66"
+  },
+  "syntaxSpecial": {
+    "fg": "#93c5fd"
+  },
+  "syntaxString": {
+    "fg": "#d19a66"
+  },
+  "title": {
+    "bold": true,
+    "fg": "#7aa2f7"
+  },
+  "ui": {
+    "bg": "#0d1117",
+    "fg": "#c9d7e8"
+  },
+  "warn": "#fff1c6"
+}

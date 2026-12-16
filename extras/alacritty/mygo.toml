@@ -1,0 +1,32 @@
+# -----------------------------------------------------------------------------
+# MyGo Alacritty Colors
+# Theme: MyGo
+# Upstream: https://github.com/MatchaTi/mygo.nvim/raw/main/extras/alacritty/mygo.toml
+# -----------------------------------------------------------------------------
+
+# Default colors
+[colors.primary]
+background = '#0d1117'
+foreground = '#c9d7e8'
+
+# Normal colors
+[colors.normal]
+black = '#0d1117'
+red = '#f0abfc'
+green = '#93c5fd'
+yellow = '#d19a66'
+blue = '#7aa2f7'
+magenta = '#bb9af7'
+cyan = '#60a5fa'
+white = '#c9d7e8'
+
+# Bright colors
+[colors.bright]
+black = '#6b7f99'
+red = '#f5d0fe'
+green = '#93c5fd'
+yellow = '#fff1c6'
+blue = '#9cc9ff'
+magenta = '#f0abfc'
+cyan = '#7dd3fc'
+white = '#e6f0ff'

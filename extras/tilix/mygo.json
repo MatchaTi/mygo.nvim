@@ -1,0 +1,26 @@
+{
+    "name": "MyGo",
+    "comment": "",
+    "use-theme-colors": false,
+    "foreground-color": "#c9d7e8",
+    "background-color": "#0d1117",
+    "palette": [
+        "#0a0e12",
+        "#f5d0fe",
+        "#d19a66",
+        "#fff1c6",
+        "#7aa2f7",
+        "#f0abfc",
+        "#bb9af7",
+        "#9cc9ff",
+        "#6b7f99",
+        "#f5d0fe",
+        "#d19a66",
+        "#fff1c6",
+        "#7aa2f7",
+        "#f0abfc",
+        "#bb9af7",
+        "#c9d7e8"
+    ]
+}
+  

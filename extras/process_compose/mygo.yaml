@@ -1,0 +1,36 @@
+style:
+  name: mygo
+  body:
+    fgColor: '#c9d7e8'
+    bgColor: '#0d1117'
+    secondaryTextColor: '#9cc9ff'
+    tertiaryTextColor: '${fg_visual}'
+    borderColor: '#6b7f99'
+  stat_table:
+    keyFgColor: '#fff1c6'
+    valueFgColor: '#c9d7e8'
+    logoColor: '#fff1c6'
+  proc_table:
+    fgColor: '#7aa2f7'
+    fgWarning: '#fff1c6'
+    fgPending: '#6b7f99'
+    fgCompleted: '#d19a66'
+    fgError: '#f0abfc'
+    headerFgColor: '#c9d7e8'
+  help:
+    fgColor: '#93c5fd'
+    keyColor: '#c9d7e8'
+    hlColor: '#d19a66'
+    categoryFgColor: '#7dd3fc'
+  dialog:
+    fgColor: '#93c5fd'
+    bgColor: '#0a0e12'
+    contrastBgColor: '#0d1117'
+    attentionBgColor: '#f0abfc'
+    buttonFgColor: '#0a0e12'
+    buttonBgColor: '#1a1f2e'
+    buttonFocusFgColor: '#0a0e12'
+    buttonFocusBgColor: '#7aa2f7'
+    labelFgColor: '#fff1c6'
+    fieldFgColor: '#0a0e12'
+    fieldBgColor: '#6b7f99'

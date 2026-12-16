@@ -1,0 +1,284 @@
+{
+  "$schema": "https://opencode.ai/theme.json",
+  "defs": {
+    "bg": "#0d1117",
+    "bg_dark": "#0d1117",
+    "bg_dark1": "#0d1117",
+    "bg_float": "#0d1117",
+    "bg_highlight": "#1a1f2e",
+    "bg_popup": "#0d1117",
+    "bg_search": "#6b7f99",
+    "bg_sidebar": "#0d1117",
+    "bg_statusline": "#0d1117",
+    "bg_visual": "#333d4b",
+    "black": "#0a0e12",
+    "blue": "#7aa2f7",
+    "blue0": "#6b7f99",
+    "blue1": "#93c5fd",
+    "blue2": "#60a5fa",
+    "blue5": "#7dd3fc",
+    "blue6": "#e6f0ff",
+    "blue7": "#6b7f99",
+    "border": "#0a0e12",
+    "border_highlight": "#78a1cf",
+    "comment": "#6b7f99",
+    "cyan": "#bb9af7",
+    "dark3": "#6b7f99",
+    "dark5": "#9cc9ff",
+    "diff_add": "#294250",
+    "diff_change": "#1b222b",
+    "diff_delete": "#463850",
+    "diff_text": "#6b7f99",
+    "error": "#f0abfc",
+    "fg": "#c9d7e8",
+    "fg_dark": "#9cc9ff",
+    "fg_float": "#c9d7e8",
+    "fg_gutter": "#6b7f99",
+    "fg_sidebar": "#9cc9ff",
+    "git_add": "#7dd3fc",
+    "git_change": "#60a5fa",
+    "git_delete": "#f0abfc",
+    "git_ignore": "#6b7f99",
+    "green": "#d19a66",
+    "green1": "#f0abfc",
+    "green2": "#7dd3fc",
+    "hint": "#7dd3fc",
+    "info": "#60a5fa",
+    "magenta": "#f0abfc",
+    "magenta2": "#f0abfc",
+    "orange": "#d19a66",
+    "purple": "#bb9af7",
+    "rainbow_1": "#7aa2f7",
+    "rainbow_2": "#fff1c6",
+    "rainbow_3": "#d19a66",
+    "rainbow_4": "#7dd3fc",
+    "rainbow_5": "#f0abfc",
+    "rainbow_6": "#bb9af7",
+    "rainbow_7": "#d19a66",
+    "rainbow_8": "#f5d0fe",
+    "red": "#f5d0fe",
+    "red1": "#f0abfc",
+    "teal": "#7dd3fc",
+    "terminal_black": "#6b7f99",
+    "terminal_black_bright": "#6b7f99",
+    "terminal_blue": "#7aa2f7",
+    "terminal_blue_bright": "#9cc9ff",
+    "terminal_cyan": "#60a5fa",
+    "terminal_cyan_bright": "#7dd3fc",
+    "terminal_green": "#93c5fd",
+    "terminal_green_bright": "#93c5fd",
+    "terminal_magenta": "#bb9af7",
+    "terminal_magenta_bright": "#f0abfc",
+    "terminal_red": "#f0abfc",
+    "terminal_red_bright": "#f5d0fe",
+    "terminal_white": "#c9d7e8",
+    "terminal_white_bright": "#e6f0ff",
+    "terminal_yellow": "#d19a66",
+    "terminal_yellow_bright": "#fff1c6",
+    "todo": "#7aa2f7",
+    "warning": "#fff1c6",
+    "yellow": "#fff1c6"
+  },
+  "theme": {
+    "primary": {
+      "dark": "blue",
+      "light": "blue"
+    },
+    "secondary": {
+      "dark": "purple",
+      "light": "purple"
+    },
+    "accent": {
+      "dark": "orange",
+      "light": "orange"
+    },
+    "error": {
+      "dark": "red1",
+      "light": "red1"
+    },
+    "warning": {
+      "dark": "yellow",
+      "light": "yellow"
+    },
+    "success": {
+      "dark": "green",
+      "light": "green"
+    },
+    "info": {
+      "dark": "blue2",
+      "light": "blue2"
+    },
+    "text": {
+      "dark": "fg",
+      "light": "fg"
+    },
+    "textMuted": {
+      "dark": "fg_dark",
+      "light": "fg_dark"
+    },
+    "background": {
+      "dark": "bg",
+      "light": "bg"
+    },
+    "backgroundPanel": {
+      "dark": "bg_dark",
+      "light": "bg_dark"
+    },
+    "backgroundElement": {
+      "dark": "bg_highlight",
+      "light": "bg_highlight"
+    },
+    "border": {
+      "dark": "black",
+      "light": "black"
+    },
+    "borderActive": {
+      "dark": "border_highlight",
+      "light": "border_highlight"
+    },
+    "borderSubtle": {
+      "dark": "dark3",
+      "light": "dark3"
+    },
+    "diffAdded": {
+      "dark": "green1",
+      "light": "green1"
+    },
+    "diffRemoved": {
+      "dark": "red1",
+      "light": "red1"
+    },
+    "diffContext": {
+      "dark": "fg_dark",
+      "light": "fg_dark"
+    },
+    "diffHunkHeader": {
+      "dark": "comment",
+      "light": "comment"
+    },
+    "diffHighlightAdded": {
+      "dark": "git_add",
+      "light": "git_add"
+    },
+    "diffHighlightRemoved": {
+      "dark": "git_delete",
+      "light": "git_delete"
+    },
+    "diffAddedBg": {
+      "dark": "diff_add",
+      "light": "diff_add"
+    },
+    "diffRemovedBg": {
+      "dark": "diff_delete",
+      "light": "diff_delete"
+    },
+    "diffContextBg": {
+      "dark": "bg_highlight",
+      "light": "bg_highlight"
+    },
+    "diffLineNumber": {
+      "dark": "fg_gutter",
+      "light": "fg_gutter"
+    },
+    "diffAddedLineNumberBg": {
+      "dark": "diff_add",
+      "light": "diff_add"
+    },
+    "diffRemovedLineNumberBg": {
+      "dark": "diff_delete",
+      "light": "diff_delete"
+    },
+    "markdownText": {
+      "dark": "fg",
+      "light": "fg"
+    },
+    "markdownHeading": {
+      "dark": "blue",
+      "light": "blue"
+    },
+    "markdownLink": {
+      "dark": "blue",
+      "light": "blue"
+    },
+    "markdownLinkText": {
+      "dark": "teal",
+      "light": "teal"
+    },
+    "markdownCode": {
+      "dark": "green",
+      "light": "green"
+    },
+    "markdownBlockQuote": {
+      "dark": "comment",
+      "light": "comment"
+    },
+    "markdownEmph": {
+      "dark": "fg",
+      "light": "fg"
+    },
+    "markdownStrong": {
+      "dark": "fg",
+      "light": "fg"
+    },
+    "markdownHorizontalRule": {
+      "dark": "fg_gutter",
+      "light": "fg_gutter"
+    },
+    "markdownListItem": {
+      "dark": "blue5",
+      "light": "blue5"
+    },
+    "markdownListEnumeration": {
+      "dark": "orange",
+      "light": "orange"
+    },
+    "markdownImage": {
+      "dark": "blue",
+      "light": "blue"
+    },
+    "markdownImageText": {
+      "dark": "teal",
+      "light": "teal"
+    },
+    "markdownCodeBlock": {
+      "dark": "fg",
+      "light": "fg"
+    },
+    "syntaxComment": {
+      "dark": "comment",
+      "light": "comment"
+    },
+    "syntaxKeyword": {
+      "dark": "purple",
+      "light": "purple"
+    },
+    "syntaxFunction": {
+      "dark": "blue",
+      "light": "blue"
+    },
+    "syntaxVariable": {
+      "dark": "fg",
+      "light": "fg"
+    },
+    "syntaxString": {
+      "dark": "green",
+      "light": "green"
+    },
+    "syntaxNumber": {
+      "dark": "orange",
+      "light": "orange"
+    },
+    "syntaxType": {
+      "dark": "blue1",
+      "light": "blue1"
+    },
+    "syntaxOperator": {
+      "dark": "blue5",
+      "light": "blue5"
+    },
+    "syntaxPunctuation": {
+      "dark": "fg_dark",
+      "light": "fg_dark"
+    }
+  }
+}
